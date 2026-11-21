@@ -1,0 +1,4 @@
+version,left,right,relation,recorded
+I01,R01,R02,same,2026-09-29
+I02,R04,R06,same,2026-09-29
+I03,R04,R06,distinct,2026-10-03
