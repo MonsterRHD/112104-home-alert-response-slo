@@ -1,0 +1,555 @@
+{
+  "document_id": "review-oct_review-1",
+  "kind": "re_review",
+  "review_window": "oct_review",
+  "as_of": "2026-10-07",
+  "created_on": "2026-10-07",
+  "same_service_commitment": true,
+  "observable_calls": 5,
+  "min_review_calls": 3,
+  "eligible": true,
+  "summary": {
+    "window": "oct_review",
+    "as_of": "2026-10-07",
+    "period": {
+      "from": "2026-10-05",
+      "to": "2026-10-07"
+    },
+    "slo_seconds": 180,
+    "min_pass_fraction": 0.85,
+    "min_review_calls": 3,
+    "counts": {
+      "reported_upper_bound": 5,
+      "confirmed_observable": 5,
+      "unconfirmable": 0,
+      "pass": 5,
+      "fail": 0,
+      "straddle": 0,
+      "unmeasured": 0
+    },
+    "pass_fraction_interval": {
+      "worst": 1.0,
+      "best": 1.0,
+      "confirmed_only": 1.0
+    },
+    "interval_causes": [],
+    "parties": [
+      {
+        "team": "A站",
+        "pass": 1,
+        "fail": 0,
+        "straddle": 0,
+        "unmeasured": 0,
+        "uncertain_responsibility_incidents": []
+      },
+      {
+        "team": "B站",
+        "pass": 2,
+        "fail": 0,
+        "straddle": 0,
+        "unmeasured": 0,
+        "uncertain_responsibility_incidents": []
+      },
+      {
+        "team": "C站",
+        "pass": 2,
+        "fail": 0,
+        "straddle": 0,
+        "unmeasured": 0,
+        "uncertain_responsibility_incidents": []
+      }
+    ],
+    "pooling_note": "全区比例为呼叫级归责后合并分母得到，不平均各站比例",
+    "verdict": "meets_standard",
+    "verdict_reason": "区间最差口径仍达到协议标准",
+    "incidents": [
+      "R07",
+      "R08",
+      "R09",
+      "R10",
+      "R11"
+    ]
+  },
+  "traces": [
+    {
+      "window": "oct_review",
+      "incident": "R07",
+      "household": "H01",
+      "area": "西路",
+      "reports": [
+        "R07"
+      ],
+      "link_versions_same": [],
+      "link_versions_distinct": [],
+      "members": [
+        {
+          "report": "R07",
+          "device": "D01",
+          "device_time": "2026-10-05T21:56:00",
+          "calibrated": {
+            "lo": "2026-10-05T21:56:00",
+            "hi": "2026-10-05T21:56:10"
+          },
+          "calibration": "K01",
+          "receipt_state": "confirmed",
+          "uplink_outage": null,
+          "receipt": "confirmed",
+          "reasons": []
+        }
+      ],
+      "receipt": "confirmed",
+      "arrival": {
+        "lo": "2026-10-05T21:56:00",
+        "hi": "2026-10-05T21:56:10"
+      },
+      "arrival_basis": [
+        "R07 经 K01 换算"
+      ],
+      "started_evidence": [
+        {
+          "evidence": "E08",
+          "report": "R07",
+          "team": "B站",
+          "from": "2026-10-05T21:57:05",
+          "to": "2026-10-05T21:57:05",
+          "recorded": "2026-10-05",
+          "supersedes": []
+        }
+      ],
+      "superseded_evidence": [],
+      "auto_evidence": [],
+      "ordering_warnings": [],
+      "response_seconds": [
+        55,
+        65
+      ],
+      "slo_seconds": 180,
+      "classification": "pass",
+      "classification_reason": "响应上界 10 秒内即不晚于 180 秒",
+      "waiting_allocation": [
+        {
+          "from": "2026-10-05T21:56:00",
+          "to": "2026-10-05T21:57:05",
+          "seconds": 65,
+          "kind": "deterministic",
+          "teams": [
+            "A站"
+          ],
+          "owner": "A站"
+        }
+      ],
+      "deadline": {
+        "lo": "2026-10-05T21:59:00",
+        "hi": "2026-10-05T21:59:10"
+      },
+      "deadline_coverage": [
+        {
+          "from": "2026-10-05T21:59:00",
+          "to": "2026-10-05T21:59:10",
+          "seconds": 10,
+          "kind": "deterministic",
+          "teams": [
+            "A站"
+          ],
+          "owner": "A站"
+        }
+      ],
+      "responsible": "A站",
+      "possible_teams": [
+        "A站"
+      ],
+      "responsibility_kind": "deterministic",
+      "denominator_role": "confirmed_observable",
+      "denominator_reason": "平台收到已证明，进入确认可观察分母"
+    },
+    {
+      "window": "oct_review",
+      "incident": "R08",
+      "household": "H05",
+      "area": "东路",
+      "reports": [
+        "R08"
+      ],
+      "link_versions_same": [],
+      "link_versions_distinct": [],
+      "members": [
+        {
+          "report": "R08",
+          "device": "D05",
+          "device_time": "2026-10-05T22:05:00",
+          "calibrated": {
+            "lo": "2026-10-05T22:05:00",
+            "hi": "2026-10-05T22:05:10"
+          },
+          "calibration": "K01",
+          "receipt_state": "confirmed",
+          "uplink_outage": null,
+          "receipt": "confirmed",
+          "reasons": []
+        }
+      ],
+      "receipt": "confirmed",
+      "arrival": {
+        "lo": "2026-10-05T22:05:00",
+        "hi": "2026-10-05T22:05:10"
+      },
+      "arrival_basis": [
+        "R08 经 K01 换算"
+      ],
+      "started_evidence": [
+        {
+          "evidence": "E09",
+          "report": "R08",
+          "team": "C站",
+          "from": "2026-10-05T22:06:05",
+          "to": "2026-10-05T22:06:05",
+          "recorded": "2026-10-05",
+          "supersedes": []
+        }
+      ],
+      "superseded_evidence": [],
+      "auto_evidence": [],
+      "ordering_warnings": [],
+      "response_seconds": [
+        55,
+        65
+      ],
+      "slo_seconds": 180,
+      "classification": "pass",
+      "classification_reason": "响应上界 10 秒内即不晚于 180 秒",
+      "waiting_allocation": [
+        {
+          "from": "2026-10-05T22:05:00",
+          "to": "2026-10-05T22:06:05",
+          "seconds": 65,
+          "kind": "deterministic",
+          "teams": [
+            "C站"
+          ],
+          "owner": "C站"
+        }
+      ],
+      "deadline": {
+        "lo": "2026-10-05T22:08:00",
+        "hi": "2026-10-05T22:08:10"
+      },
+      "deadline_coverage": [
+        {
+          "from": "2026-10-05T22:08:00",
+          "to": "2026-10-05T22:08:10",
+          "seconds": 10,
+          "kind": "deterministic",
+          "teams": [
+            "C站"
+          ],
+          "owner": "C站"
+        }
+      ],
+      "responsible": "C站",
+      "possible_teams": [
+        "C站"
+      ],
+      "responsibility_kind": "deterministic",
+      "denominator_role": "confirmed_observable",
+      "denominator_reason": "平台收到已证明，进入确认可观察分母"
+    },
+    {
+      "window": "oct_review",
+      "incident": "R09",
+      "household": "H02",
+      "area": "西路",
+      "reports": [
+        "R09"
+      ],
+      "link_versions_same": [],
+      "link_versions_distinct": [],
+      "members": [
+        {
+          "report": "R09",
+          "device": "D02",
+          "device_time": "2026-10-06T21:57:00",
+          "calibrated": {
+            "lo": "2026-10-06T21:57:00",
+            "hi": "2026-10-06T21:57:10"
+          },
+          "calibration": "K01",
+          "receipt_state": "confirmed",
+          "uplink_outage": null,
+          "receipt": "confirmed",
+          "reasons": []
+        }
+      ],
+      "receipt": "confirmed",
+      "arrival": {
+        "lo": "2026-10-06T21:57:00",
+        "hi": "2026-10-06T21:57:10"
+      },
+      "arrival_basis": [
+        "R09 经 K01 换算"
+      ],
+      "started_evidence": [
+        {
+          "evidence": "E10",
+          "report": "R09",
+          "team": "A站",
+          "from": "2026-10-06T21:58:00",
+          "to": "2026-10-06T21:58:00",
+          "recorded": "2026-10-06",
+          "supersedes": []
+        }
+      ],
+      "superseded_evidence": [],
+      "auto_evidence": [],
+      "ordering_warnings": [],
+      "response_seconds": [
+        50,
+        60
+      ],
+      "slo_seconds": 180,
+      "classification": "pass",
+      "classification_reason": "响应上界 10 秒内即不晚于 180 秒",
+      "waiting_allocation": [
+        {
+          "from": "2026-10-06T21:57:00",
+          "to": "2026-10-06T21:58:00",
+          "seconds": 60,
+          "kind": "deterministic",
+          "teams": [
+            "A站"
+          ],
+          "owner": "A站"
+        }
+      ],
+      "deadline": {
+        "lo": "2026-10-06T22:00:00",
+        "hi": "2026-10-06T22:00:10"
+      },
+      "deadline_coverage": [
+        {
+          "from": "2026-10-06T22:00:00",
+          "to": "2026-10-06T22:00:10",
+          "seconds": 10,
+          "kind": "deterministic",
+          "teams": [
+            "B站"
+          ],
+          "owner": "B站"
+        }
+      ],
+      "responsible": "B站",
+      "possible_teams": [
+        "B站"
+      ],
+      "responsibility_kind": "deterministic",
+      "denominator_role": "confirmed_observable",
+      "denominator_reason": "平台收到已证明，进入确认可观察分母"
+    },
+    {
+      "window": "oct_review",
+      "incident": "R10",
+      "household": "H03",
+      "area": "西路",
+      "reports": [
+        "R10"
+      ],
+      "link_versions_same": [],
+      "link_versions_distinct": [],
+      "members": [
+        {
+          "report": "R10",
+          "device": "D03",
+          "device_time": "2026-10-06T22:01:10",
+          "calibrated": {
+            "lo": "2026-10-06T22:01:10",
+            "hi": "2026-10-06T22:01:20"
+          },
+          "calibration": "K01",
+          "receipt_state": "confirmed",
+          "uplink_outage": null,
+          "receipt": "confirmed",
+          "reasons": []
+        }
+      ],
+      "receipt": "confirmed",
+      "arrival": {
+        "lo": "2026-10-06T22:01:10",
+        "hi": "2026-10-06T22:01:20"
+      },
+      "arrival_basis": [
+        "R10 经 K01 换算"
+      ],
+      "started_evidence": [
+        {
+          "evidence": "E11",
+          "report": "R10",
+          "team": "B站",
+          "from": "2026-10-06T22:02:00",
+          "to": "2026-10-06T22:02:00",
+          "recorded": "2026-10-06",
+          "supersedes": []
+        }
+      ],
+      "superseded_evidence": [],
+      "auto_evidence": [],
+      "ordering_warnings": [],
+      "response_seconds": [
+        40,
+        50
+      ],
+      "slo_seconds": 180,
+      "classification": "pass",
+      "classification_reason": "响应上界 10 秒内即不晚于 180 秒",
+      "waiting_allocation": [
+        {
+          "from": "2026-10-06T22:01:10",
+          "to": "2026-10-06T22:02:00",
+          "seconds": 50,
+          "kind": "deterministic",
+          "teams": [
+            "B站"
+          ],
+          "owner": "B站"
+        }
+      ],
+      "deadline": {
+        "lo": "2026-10-06T22:04:10",
+        "hi": "2026-10-06T22:04:20"
+      },
+      "deadline_coverage": [
+        {
+          "from": "2026-10-06T22:04:10",
+          "to": "2026-10-06T22:04:20",
+          "seconds": 10,
+          "kind": "deterministic",
+          "teams": [
+            "B站"
+          ],
+          "owner": "B站"
+        }
+      ],
+      "responsible": "B站",
+      "possible_teams": [
+        "B站"
+      ],
+      "responsibility_kind": "deterministic",
+      "denominator_role": "confirmed_observable",
+      "denominator_reason": "平台收到已证明，进入确认可观察分母"
+    },
+    {
+      "window": "oct_review",
+      "incident": "R11",
+      "household": "H04",
+      "area": "东路",
+      "reports": [
+        "R11"
+      ],
+      "link_versions_same": [],
+      "link_versions_distinct": [],
+      "members": [
+        {
+          "report": "R11",
+          "device": "D04",
+          "device_time": "2026-10-06T21:55:00",
+          "calibrated": {
+            "lo": "2026-10-06T21:55:00",
+            "hi": "2026-10-06T21:55:10"
+          },
+          "calibration": "K01",
+          "receipt_state": "confirmed",
+          "uplink_outage": null,
+          "receipt": "confirmed",
+          "reasons": []
+        }
+      ],
+      "receipt": "confirmed",
+      "arrival": {
+        "lo": "2026-10-06T21:55:00",
+        "hi": "2026-10-06T21:55:10"
+      },
+      "arrival_basis": [
+        "R11 经 K01 换算"
+      ],
+      "started_evidence": [
+        {
+          "evidence": "E12",
+          "report": "R11",
+          "team": "C站",
+          "from": "2026-10-06T21:57:00",
+          "to": "2026-10-06T21:57:00",
+          "recorded": "2026-10-06",
+          "supersedes": []
+        }
+      ],
+      "superseded_evidence": [],
+      "auto_evidence": [],
+      "ordering_warnings": [],
+      "response_seconds": [
+        110,
+        120
+      ],
+      "slo_seconds": 180,
+      "classification": "pass",
+      "classification_reason": "响应上界 10 秒内即不晚于 180 秒",
+      "waiting_allocation": [
+        {
+          "from": "2026-10-06T21:55:00",
+          "to": "2026-10-06T21:57:00",
+          "seconds": 120,
+          "kind": "deterministic",
+          "teams": [
+            "C站"
+          ],
+          "owner": "C站"
+        }
+      ],
+      "deadline": {
+        "lo": "2026-10-06T21:58:00",
+        "hi": "2026-10-06T21:58:10"
+      },
+      "deadline_coverage": [
+        {
+          "from": "2026-10-06T21:58:00",
+          "to": "2026-10-06T21:58:10",
+          "seconds": 10,
+          "kind": "deterministic",
+          "teams": [
+            "C站"
+          ],
+          "owner": "C站"
+        }
+      ],
+      "responsible": "C站",
+      "possible_teams": [
+        "C站"
+      ],
+      "responsibility_kind": "deterministic",
+      "denominator_role": "confirmed_observable",
+      "denominator_reason": "平台收到已证明，进入确认可观察分母"
+    }
+  ],
+  "decisions": [
+    {
+      "notice": "N01",
+      "action": "hold_open",
+      "owner": "平台",
+      "reason": "新值守段内没有该责任方相同承诺下的确定达标呼叫"
+    },
+    {
+      "notice": "R-sept-R05",
+      "action": "close",
+      "owner": "C站",
+      "evidence": [
+        "R08",
+        "R11"
+      ]
+    },
+    {
+      "notice": "R-sept-R06",
+      "action": "close",
+      "owner": "A站",
+      "evidence": [
+        "R07"
+      ]
+    }
+  ]
+}

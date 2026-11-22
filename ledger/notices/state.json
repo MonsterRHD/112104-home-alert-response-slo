@@ -1,0 +1,86 @@
+{
+  "notices": {
+    "N01": {
+      "notice": "N01",
+      "window": "sept",
+      "subject": "R01",
+      "current_owner": "平台",
+      "status": "open",
+      "delivered_on": "2026-10-01",
+      "origin": "served_notices.csv",
+      "events": [
+        {
+          "event": "delivered",
+          "on": "2026-10-01",
+          "owner": "B站",
+          "detail": "送达事实由 served_notices 登记，台账只引用不修改"
+        },
+        {
+          "event": "reaffirmed",
+          "on": "2026-10-01",
+          "owner": "B站",
+          "detail": "更正后仍由该方担责；依据 sept-issue-1"
+        },
+        {
+          "event": "transferred",
+          "on": "2026-10-03",
+          "from_owner": "B站",
+          "owner": "平台",
+          "detail": "凭证更正后责任方变化，督导显式移交；依据 sept-correction-1。响应 375–375 秒，确定超时；截止时刻 2026-09-28T22:00:55 处于平台 单独值守范围"
+        }
+      ]
+    },
+    "R-sept-R05": {
+      "notice": "R-sept-R05",
+      "window": "sept",
+      "subject": "R05",
+      "current_owner": "C站",
+      "status": "closed_passed",
+      "delivered_on": null,
+      "origin": "sept-issue-1",
+      "events": [
+        {
+          "event": "raised",
+          "on": "2026-10-01",
+          "owner": "C站",
+          "detail": "依据 sept-issue-1 发起整改"
+        },
+        {
+          "event": "reaffirmed",
+          "on": "2026-10-03",
+          "owner": "C站",
+          "detail": "更正后仍由该方担责；依据 sept-correction-1"
+        },
+        {
+          "event": "re_review_passed",
+          "on": "2026-10-07",
+          "owner": "C站",
+          "detail": "复验窗口 oct_review 中 2 次确定达标（R08, R11）"
+        }
+      ]
+    },
+    "R-sept-R06": {
+      "notice": "R-sept-R06",
+      "window": "sept",
+      "subject": "R06",
+      "current_owner": "A站",
+      "status": "closed_passed",
+      "delivered_on": null,
+      "origin": "sept-correction-1",
+      "events": [
+        {
+          "event": "raised",
+          "on": "2026-10-03",
+          "owner": "A站",
+          "detail": "依据 sept-correction-1 发起整改"
+        },
+        {
+          "event": "re_review_passed",
+          "on": "2026-10-07",
+          "owner": "A站",
+          "detail": "复验窗口 oct_review 中 1 次确定达标（R07）"
+        }
+      ]
+    }
+  }
+}
